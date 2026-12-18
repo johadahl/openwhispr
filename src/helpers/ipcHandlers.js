@@ -291,7 +291,6 @@ const {
   resolveSpeakerIndexBase,
 } = require("./speakerIndexBase");
 const { downsample24kTo16k, pcm16ToWav } = require("../utils/audioUtils");
-const postMigrationDetector = require("./postMigrationDetector");
 const screenContextCapture = require("./screenContextCapture");
 const { resolveDictationTarget } = require("./toneAppCategories");
 const { listDictationTargetApps } = require("./installedApps");
@@ -600,7 +599,6 @@ class IPCHandlers {
 
     this.diarizationManager = managers.diarizationManager;
     this.windowManager = managers.windowManager;
-    this.updateManager = managers.updateManager;
     this.windowsKeyManager = managers.windowsKeyManager;
     this.linuxKeyManager = managers.linuxKeyManager;
     this.textEditMonitor = managers.textEditMonitor;
@@ -619,7 +617,7 @@ class IPCHandlers {
     this.meetingAecManager = managers.meetingAecManager;
     this.getSemanticSearch = managers.getSemanticSearch;
     this.oauthProtocolRegistered = managers.oauthProtocolRegistered === true;
-    this.oauthProtocol = managers.oauthProtocol || "openwhispr";
+    this.oauthProtocol = managers.oauthProtocol || "localwhispr";
     this.sessionId = crypto.randomUUID();
     // requestId -> AbortControllers for in-flight audio-upload work (cloud
     // upload, bring-your-own-key upload, or local transcription + diarization
@@ -4426,16 +4424,6 @@ class IPCHandlers {
     // instance would have no renderer: just quit there.
     ipcMain.handle("relaunch-app", async () => {
       if (process.env.NODE_ENV === "development") return app.quit();
-      // Once Squirrel.Mac holds a downloaded update it installs it on this quit regardless
-      // of any flag, so the updater owns that restart instead of racing app.relaunch().
-      if (this.updateManager.hasStagedUpdate()) {
-        const { success } = await this.updateManager.restartIntoStagedUpdate().catch((error) => {
-          debugLogger.error("Restart into staged update failed", { error: error.message });
-          return { success: false };
-        });
-        if (success) return;
-      }
-      this.updateManager.deferInstallOnQuit();
       const { launcherPath, args } = getRelaunchOptions({
         argv: process.argv,
         protocol: this.oauthProtocol,
@@ -4571,7 +4559,7 @@ class IPCHandlers {
 
       // These caches are not owned by one account. Remove them only through
       // the explicit device-erasure path, never during normal account deletion.
-      const homeCacheRoot = path.join(os.homedir(), ".cache", "openwhispr");
+      const homeCacheRoot = path.join(os.homedir(), ".cache", "localwhispr");
       for (const cacheName of ["embedding-models", "qdrant-data", "qdrant-data-dev", "yt-dlp"]) {
         try {
           fs.rmSync(path.join(homeCacheRoot, cacheName), { recursive: true, force: true });
@@ -13969,65 +13957,11 @@ class IPCHandlers {
       }
     });
 
-    ipcMain.handle(
-      "get-model-registry-updates",
-      () => process.env.OPENWHISPR_MODEL_REGISTRY_MODE !== "bundled"
-    );
-
-    ipcMain.handle("set-model-registry-updates", async (event, enabled) => {
-      try {
-        await this.environmentManager.saveModelRegistryUpdates(enabled === true);
-        return { success: true };
-      } catch (error) {
-        debugLogger.error("Failed to save model catalog updates setting:", error);
-        return { success: false, error: error.message };
-      }
-    });
-
-    ipcMain.handle("check-for-updates", async () => {
-      return this.updateManager.checkForUpdates();
-    });
-
-    ipcMain.handle("download-update", async () => {
-      return this.updateManager.downloadUpdate();
-    });
-
-    ipcMain.handle("install-update", async () => {
-      return this.updateManager.installUpdate();
-    });
-
-    ipcMain.handle("get-app-version", async () => {
-      return this.updateManager.getAppVersion();
-    });
-
-    ipcMain.handle("get-post-migration-state", () => ({
-      justMigrated: postMigrationDetector.isReturningFromOldBundle(),
-    }));
+    ipcMain.handle("get-app-version", () => ({ version: app.getVersion() }));
 
     ipcMain.handle("get-oauth-protocol-registered", () => this.oauthProtocolRegistered);
 
     ipcMain.handle("get-oauth-protocol", () => this.oauthProtocol);
-
-    ipcMain.handle("mark-bundle-migrated", () => {
-      postMigrationDetector.markBundleMigrated();
-    });
-
-    ipcMain.handle("mark-bundle-migration-dismissed", () => {
-      postMigrationDetector.markBundleMigrationDismissed();
-    });
-
-    ipcMain.handle("get-update-status", async () => {
-      return this.updateManager.getUpdateStatus();
-    });
-
-    ipcMain.handle("get-update-info", async () => {
-      return this.updateManager.getUpdateInfo();
-    });
-
-    ipcMain.handle("set-auto-updates-enabled", async (_event, enabled) => {
-      this.updateManager.setAutoUpdatesEnabled(enabled === true);
-      return { success: true };
-    });
 
     // AssemblyAI's BYOK grant lives 60 seconds against a 5-minute cache window,
     // so the client's token cache is bypassed.
@@ -15291,10 +15225,6 @@ class IPCHandlers {
       } catch (error) {
         return { success: false };
       }
-    });
-
-    ipcMain.handle("get-md5-hash", (_event, text) => {
-      return crypto.createHash("md5").update(text.toLowerCase().trim()).digest("hex");
     });
 
     const NOTIFICATION_PREF_KEYS = new Set([

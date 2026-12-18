@@ -83,9 +83,6 @@
     "quit": "Sair do OpenWhispr",
     "speech": "Fala",
     "settings": "Configurações...",
-    "help": "Ajuda",
-    "learnMore": "Saiba mais",
-    "sendFeedback": "Enviar feedback...",
     "file": "Arquivo",
     "closeWindow": "Fechar janela",
     "edit": "Editar",
@@ -267,7 +264,6 @@
         "titleLineOne": "Experimente seu",
         "titleLineTwo": "primeiro ditado",
         "description": "Pressione {{hotkey}} e comece a falar. O OpenWhispr vai transformar sua voz em texto.",
-        "founder": "Oi, eu sou o Gabe, o fundador. Obrigado por experimentar o OpenWhispr!",
         "prompt": "Clique na caixa abaixo, pressione seu atalho e me conte: o que você adoraria que o OpenWhispr fizesse por você?",
         "placeholder": "Clique aqui e depois pressione seu atalho. O OpenWhispr digita em qualquer caixa de texto."
       },
@@ -656,19 +652,6 @@
     }
   },
   "controlPanel": {
-    "update": {
-      "readyTitle": "Atualização pronta para instalar",
-      "readyDescription": "Clique em 'Instalar atualização' para reiniciar com a versão mais recente.",
-      "installTitle": "Instalar atualização",
-      "installDescription": "O OpenWhispr será reiniciado para aplicar a atualização. O trabalho em andamento será salvo.",
-      "couldNotInstallTitle": "Não foi possível instalar a atualização",
-      "couldNotInstallDescription": "Algo deu errado. Tente novamente.",
-      "couldNotDownloadTitle": "Não foi possível baixar a atualização",
-      "couldNotDownloadDescription": "Verifique sua conexão e tente novamente.",
-      "installing": "Instalando...",
-      "installButton": "Instalar atualização",
-      "availableButton": "Atualização disponível"
-    },
     "limit": {
       "weeklyDescription": "Seu limite é redefinido continuamente. Faça upgrade para Pro para uso ilimitado."
     },
@@ -1221,15 +1204,6 @@
       }
     }
   },
-  "auth": {
-    "legal": {
-      "and": "e",
-      "prefix": "Ao continuar, você concorda com nossos",
-      "privacy": "Política de Privacidade",
-      "suffix": "",
-      "terms": "Termos de Serviço"
-    }
-  },
   "cleanupPrompt": "Limpeza",
   "developerSection": {
     "currentLogFile": "Arquivo de log atual",
@@ -1551,10 +1525,6 @@
       "system": {
         "description": "Atualizações, armazenamento e ferramentas de desenvolvimento",
         "label": "Sistema"
-      },
-      "help": {
-        "label": "Obter ajuda",
-        "description": "Relate um problema, sugira uma ideia ou encontre uma resposta."
       }
     },
     "title": "Configurações"
@@ -1864,68 +1834,12 @@
         },
         "wlCopyDesc": "Ferramenta de área de transferência da qual os apps Wayland leem o texto colado nesta área de trabalho"
       },
-      "updates": {
-        "automaticUpdates": "Atualizações automáticas",
-        "automaticUpdatesDescription": "Baixar e instalar atualizações em segundo plano",
-        "badges": {
-          "dev": "Dev",
-          "latest": "Mais recente",
-          "update": "Atualização"
-        },
-        "checkForUpdates": "Verificar atualizações",
-        "checking": "Verificando...",
-        "checksOff": "Esta versão não procura atualizações",
+      "version": {
+        "title": "Versão",
         "currentVersion": "Versão atual",
         "devMode": "Executando em modo de desenvolvimento",
-        "dialogs": {
-          "almostThere": {
-            "description": "A atualização está quase pronta. Aguarde um momento.",
-            "title": "Quase lá"
-          },
-          "checkFailed": {
-            "description": "Tivemos dificuldade ao verificar atualizações. Tente novamente mais tarde.",
-            "title": "Não foi possível verificar atualizações"
-          },
-          "downloadFailed": {
-            "description": "Tivemos dificuldade ao baixar a atualização. Tente novamente.",
-            "title": "Não foi possível baixar a atualização"
-          },
-          "installFailed": {
-            "description": "Tivemos dificuldade ao instalar a atualização. Tente novamente.",
-            "title": "Não foi possível instalar a atualização"
-          },
-          "installUpdate": {
-            "confirmText": "Instalar e reiniciar",
-            "description": "O OpenWhispr será reiniciado para aplicar a atualização.",
-            "title": "Instalar atualização"
-          },
-          "noUpdates": {
-            "description": "Você está na versão mais recente.",
-            "title": "Sem atualizações"
-          },
-          "updateAvailable": {
-            "description": "Atualização disponível: v{{version}}",
-            "title": "Atualização disponível"
-          }
-        },
-        "downloadUpdate": "Baixar atualização {{version}}",
-        "downloading": "Baixando... {{progress}}%",
-        "installAndRestart": "Instalar e reiniciar",
-        "latestVersion": "Você está na versão mais recente",
-        "managedByPackageManager": "As atualizações são instaladas pelo seu gerenciador de pacotes",
-        "newVersion": "Uma versão mais recente está disponível",
-        "newVersionAvailable": "Nova versão disponível",
-        "restarting": "Reiniciando...",
-        "title": "Atualizações",
-        "versionPlaceholder": "—",
-        "whatsNew": "Novidades na v{{version}}",
-        "managedByOrganization": "Gerido pela sua organização.",
-        "itManaged": "A sua organização gere as atualizações.",
-        "policyLoading": "A carregar as definições de atualização…",
-        "policyUnavailable": "Não foi possível carregar as definições de atualização. Verifique se há atualizações para tentar novamente.",
-        "policyChanged": "A política de atualizações mudou. Verifique novamente se há atualizações.",
-        "managedBadge": "Gerido",
-        "stagedBeforePolicy": "Uma atualização foi preparada antes da aplicação desta política e poderá ser instalada ao fechar a aplicação. Contacte a equipa de TI antes de fechar ou reiniciar."
+        "devBadge": "Dev",
+        "versionPlaceholder": "—"
       },
       "translationHotkey": {
         "title": "Atalho de Tradução",
@@ -1959,8 +1873,6 @@
       "cloudBackupDescription": "Salve suas transcrições e notas na nuvem para acesso contínuo em todos os dispositivos.",
       "cloudBackupTeamCaveat": "Notas em teamspaces e notas que você compartilhou são sempre sincronizadas, independentemente desta configuração. Chats que usam conteúdo privado ficam neste dispositivo. Chats de versões anteriores e chats restaurados de um backup também são excluídos.",
       "cloudNotesMigration": "Fazendo backup das notas… {{done}} / {{total}}",
-      "description": "Controle quais dados saem do seu dispositivo. Tudo está desativado por padrão.",
-      "title": "Privacidade",
       "insightsSync": "Sincronizar Estatísticas pessoais",
       "insightsSyncDescription": "Sincronize contagens de palavras, a data e a hora exata de cada ditado, durações e tipos de modelo entre seus dispositivos. O conteúdo das transcrições nunca é incluído. Quando você está conectado, limpar o histórico também remove essas contagens deste dispositivo e da sua conta.",
       "insightsSyncRequiresAccount": "Entre na sua conta para sincronizar dados de Estatísticas sem conteúdo entre seus dispositivos.",
@@ -1970,8 +1882,6 @@
       "leaderboardRequiresHistory": "Ative a retenção de dados antes de participar das classificações.",
       "usageAnalytics": "Análise de uso",
       "usageAnalyticsDescription": "Ajude-nos a melhorar o OpenWhispr compartilhando métricas anônimas de desempenho. Nunca enviamos conteúdo de transcrição — apenas dados de tempo e erros.",
-      "modelListUpdates": "Atualizações da lista de modelos",
-      "modelListUpdatesDescription": "Verifica a cada 15 minutos a lista pública de modelos do OpenWhispr no GitHub para encontrar modelos novos e descontinuados. As alterações entram totalmente em vigor após reiniciar.",
       "dataRetention": "Retenção de dados",
       "dataRetentionDescription": "Armazenar transcrições e áudio localmente no seu histórico. Quando desativado, as transcrições são coladas mas não salvas.",
       "transcriptRetention": "Retenção de transcrições",
@@ -3357,14 +3267,6 @@
     "upload": "Enviar",
     "dictionary": "Dicionário",
     "settings": "Configurações",
-    "getHelp": "Ajuda",
-    "githubStar": {
-      "title": "O OpenWhispr é de código aberto",
-      "body": "Se ele economiza seu tempo, uma estrela no GitHub ajuda mais gente a encontrá-lo.",
-      "localTitle": "Sua voz fica neste dispositivo",
-      "localBody": "O OpenWhispr é de código aberto. Uma estrela no GitHub ajuda mais gente a encontrá-lo.",
-      "action": "Dar estrela no GitHub"
-    },
     "integrations": "Integrações",
     "chat": "Chat",
     "collapse": "Recolher barra lateral",
@@ -3418,81 +3320,6 @@
     "openFailed": "Esta conversa não está mais disponível.",
     "localModelDownloading": "O modelo do assistente ainda está sendo baixado. O chat será ativado quando estiver pronto.",
     "localModelMissing": "Escolha um modelo para Chat em Configurações para conversar neste dispositivo."
-  },
-  "help": {
-    "open": "Abrir",
-    "helpCenter": {
-      "title": "Central de ajuda",
-      "description": "Guias e respostas para as perguntas que mais ouvimos."
-    },
-    "feedback": {
-      "title": "Enviar feedback",
-      "problem": {
-        "tab": "Problema",
-        "title": "Relatar um problema",
-        "description": "Conte o que aconteceu. Uma pessoa lê cada relato e responde por e-mail.",
-        "placeholder": "O que aconteceu, o que você esperava e o que tentou",
-        "send": "Enviar relato",
-        "sentTitle": "Obrigado, seu relato chegou até nós."
-      },
-      "idea": {
-        "tab": "Ideia",
-        "title": "Sugerir uma ideia",
-        "description": "O que deixaria o OpenWhispr mais útil? Conte para que você o usaria.",
-        "placeholder": "O que você gostaria que o OpenWhispr fizesse e como isso ajudaria você",
-        "send": "Enviar ideia",
-        "sentTitle": "Obrigado, sua ideia chegou até nós."
-      },
-      "addScreenshot": "Adicionar captura de tela",
-      "pasteHint": "ou cole uma na caixa de texto",
-      "removeScreenshot": "Remover {{name}}",
-      "includeDiagnostics": "Incluir versão do app, sistema operacional e resumo da configuração",
-      "diagnosticsHint": "Ajuda a reproduzir o problema. Nunca suas notas, transcrições, áudio ou chaves de API.",
-      "showDetails": "Mostrar detalhes",
-      "hideDetails": "Ocultar detalhes",
-      "details": {
-        "appVersion": "Versão do app",
-        "os": "Sistema",
-        "locale": "Idioma",
-        "transcription": "Voz para texto",
-        "cleanup": "Limpeza com IA",
-        "plan": "Plano"
-      },
-      "replyTo": "Vamos responder para {{email}}",
-      "sentDescription": "Uma pessoa vai responder para {{email}}, normalmente em até um dia útil. Para acrescentar algo, basta responder a esse e-mail.",
-      "sendAnother": "Enviar outro",
-      "errors": {
-        "failed": "Não conseguimos enviar. Verifique sua conexão e tente de novo.",
-        "rateLimited": "Você enviou muitos feedbacks hoje. Tente de novo mais tarde ou escreva para support@openwhispr.com.",
-        "screenshotUnreadable": "Não foi possível ler essa imagem. Tente um PNG ou JPEG.",
-        "screenshotTooLarge": "Essa captura de tela é grande demais para enviar. Tente uma menor."
-      },
-      "email": {
-        "title": "Envie seu feedback por e-mail",
-        "description": "Entre para enviar daqui ou escreva para support@openwhispr.com. A versão do app e o sistema operacional já vão no rascunho para você.",
-        "send": "Enviar e-mail ao suporte",
-        "copyAddress": "Copiar endereço"
-      }
-    },
-    "community": {
-      "title": "Comunidade",
-      "github": {
-        "title": "Abrir uma issue no GitHub",
-        "description": "Para bugs técnicos com logs ou passos. Sua versão e seu sistema operacional já vêm preenchidos.",
-        "action": "Nova issue"
-      },
-      "discord": {
-        "title": "Comunidade no Discord",
-        "description": "Tire dúvidas e veja como outras pessoas usam o OpenWhispr.",
-        "action": "Entrar no Discord"
-      }
-    }
-  },
-  "postMigration": {
-    "title": "Bem-vindo de volta ao OpenWhispr",
-    "description": "Suas notas e configurações foram mantidas da versão anterior. No entanto, o macOS trata isto como um novo app, então algumas permissões precisam ser concedidas novamente.",
-    "done": "Concluído",
-    "remindLater": "Lembrar-me mais tarde"
   },
   "apiKeyInput": {
     "placeholder": "Cole sua chave API",
@@ -4005,8 +3832,7 @@
         "calendars": "Calendários",
         "api": "Chaves de API",
         "mcp": "Servidor MCP"
-      },
-      "docs": "Documentação de integrações"
+      }
     },
     "connectors": {
       "description": "Deixe o assistente usar suas ferramentas. Você aprova cada e-mail, mensagem e issue antes do envio."

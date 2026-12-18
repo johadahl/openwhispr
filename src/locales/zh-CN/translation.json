@@ -83,9 +83,6 @@
     "quit": "退出 OpenWhispr",
     "speech": "语音",
     "settings": "设置...",
-    "help": "帮助",
-    "learnMore": "了解更多",
-    "sendFeedback": "发送反馈...",
     "file": "文件",
     "closeWindow": "关闭窗口",
     "edit": "编辑",
@@ -273,7 +270,6 @@
         "titleLineOne": "试试你的",
         "titleLineTwo": "第一次听写",
         "description": "按 {{hotkey}} 开始说话，OpenWhispr 会把你的语音转成文字。",
-        "founder": "你好，我是创始人 Gabe。感谢你试用 OpenWhispr！",
         "prompt": "点击下面的输入框，按下快捷键，然后告诉我：你希望 OpenWhispr 为你做些什么？",
         "placeholder": "点击这里，然后按下快捷键。OpenWhispr 可以在任何文本框中输入。"
       },
@@ -662,19 +658,6 @@
     }
   },
   "controlPanel": {
-    "update": {
-      "readyTitle": "更新已准备就绪",
-      "readyDescription": "点击“安装更新”以重启并安装最新版本。",
-      "installTitle": "安装更新",
-      "installDescription": "OpenWhispr 将重启以应用更新。当前进行中的工作将被保存。",
-      "couldNotInstallTitle": "无法安装更新",
-      "couldNotInstallDescription": "出了点问题，请重试。",
-      "couldNotDownloadTitle": "无法下载更新",
-      "couldNotDownloadDescription": "请检查网络连接后重试。",
-      "installing": "正在安装...",
-      "installButton": "安装更新",
-      "availableButton": "有可用更新"
-    },
     "limit": {
       "weeklyDescription": "你的额度按滚动方式重置。升级到 Pro 可不受限制。"
     },
@@ -1227,15 +1210,6 @@
       }
     }
   },
-  "auth": {
-    "legal": {
-      "and": "和",
-      "prefix": "继续即表示你同意我们的",
-      "privacy": "隐私政策",
-      "suffix": "",
-      "terms": "服务条款"
-    }
-  },
   "cleanupPrompt": "文本整理",
   "developerSection": {
     "currentLogFile": "当前日志文件",
@@ -1557,10 +1531,6 @@
       "system": {
         "description": "更新、存储与开发者工具",
         "label": "系统"
-      },
-      "help": {
-        "label": "获取帮助",
-        "description": "报告问题、提出想法,或查找答案。"
       }
     },
     "title": "设置"
@@ -1870,68 +1840,12 @@
         },
         "wlCopyDesc": "此桌面上 Wayland 应用读取粘贴文本所用的剪贴板工具"
       },
-      "updates": {
-        "automaticUpdates": "自动更新",
-        "automaticUpdatesDescription": "在后台下载并安装更新",
-        "badges": {
-          "dev": "开发版",
-          "latest": "最新",
-          "update": "更新"
-        },
-        "checkForUpdates": "检查更新",
-        "checking": "检查中...",
-        "checksOff": "此版本不会检查更新",
+      "version": {
+        "title": "版本",
         "currentVersion": "当前版本",
         "devMode": "正在开发模式下运行",
-        "dialogs": {
-          "almostThere": {
-            "description": "更新即将就绪，请稍候。",
-            "title": "即将完成"
-          },
-          "checkFailed": {
-            "description": "检查更新时出错，请稍后重试。",
-            "title": "无法检查更新"
-          },
-          "downloadFailed": {
-            "description": "下载更新时出错，请重试。",
-            "title": "无法下载更新"
-          },
-          "installFailed": {
-            "description": "安装更新时出错，请重试。",
-            "title": "无法安装更新"
-          },
-          "installUpdate": {
-            "confirmText": "安装并重启",
-            "description": "OpenWhispr 将重启以应用更新。",
-            "title": "安装更新"
-          },
-          "noUpdates": {
-            "description": "你已经是最新版本。",
-            "title": "无可用更新"
-          },
-          "updateAvailable": {
-            "description": "有可用更新：v{{version}}",
-            "title": "有可用更新"
-          }
-        },
-        "downloadUpdate": "下载更新 {{version}}",
-        "downloading": "下载中... {{progress}}%",
-        "installAndRestart": "安装并重启",
-        "latestVersion": "你已经是最新版本",
-        "managedByPackageManager": "更新通过您的包管理器安装",
-        "newVersion": "有更新的版本可用",
-        "newVersionAvailable": "有新版本可用",
-        "restarting": "正在重启...",
-        "title": "更新",
-        "versionPlaceholder": "—",
-        "whatsNew": "v{{version}} 更新内容",
-        "managedByOrganization": "由你的组织管理。",
-        "itManaged": "更新由你的组织管理。",
-        "policyLoading": "正在加载更新设置…",
-        "policyUnavailable": "无法加载更新设置。请检查更新以重试。",
-        "policyChanged": "更新策略已更改。请再次检查更新。",
-        "managedBadge": "受管理",
-        "stagedBeforePolicy": "在此策略生效前已有更新准备就绪，可能会在退出应用时安装。退出或重启前请联系 IT 部门。"
+        "devBadge": "开发版",
+        "versionPlaceholder": "—"
       },
       "translationHotkey": {
         "title": "翻译快捷键",
@@ -1965,8 +1879,6 @@
       "cloudBackupDescription": "将转录记录和笔记备份到云端，实现跨设备无缝访问。",
       "cloudBackupTeamCaveat": "Teamspace 中的笔记和您已分享的笔记会始终同步，不受此设置影响。 使用私密内容的对话仅保留在此设备上。 早期版本中的对话和从备份恢复的对话也不参与备份。",
       "cloudNotesMigration": "正在备份笔记… {{done}} / {{total}}",
-      "description": "控制哪些数据会离开你的设备。默认全部关闭。",
-      "title": "隐私",
       "insightsSync": "同步个人统计",
       "insightsSyncDescription": "在你的设备之间同步字数、每次听写的日期和精确时间、时长和模型类型。转录内容永远不会包含在内。登录后清除历史记录，也会从此设备和你的账户中删除这些统计数据。",
       "insightsSyncRequiresAccount": "登录后即可在设备之间同步不含内容的统计数据。",
@@ -1976,8 +1888,6 @@
       "leaderboardRequiresHistory": "加入排行榜前，请先开启数据保留。",
       "usageAnalytics": "使用分析",
       "usageAnalyticsDescription": "通过分享匿名性能数据帮助我们改进 OpenWhispr。我们绝不发送转录内容——仅发送计时和错误数据。",
-      "modelListUpdates": "模型列表更新",
-      "modelListUpdatesDescription": "每 15 分钟检查 GitHub 上 OpenWhispr 的公开模型列表，获取新增和已停用的模型。更改将在重启后完全生效。",
       "dataRetention": "数据保留",
       "dataRetentionDescription": "将转录和音频本地保存到历史记录中。禁用后，转录内容会被粘贴但不会被保存。",
       "transcriptRetention": "转录保留",
@@ -3349,14 +3259,6 @@
     "upload": "上传",
     "dictionary": "词典",
     "settings": "设置",
-    "getHelp": "帮助",
-    "githubStar": {
-      "title": "OpenWhispr 是开源的",
-      "body": "如果它帮你节省了时间,在 GitHub 上点个 Star 能让更多人发现它。",
-      "localTitle": "你的声音只留在这台设备上",
-      "localBody": "OpenWhispr 是开源的。在 GitHub 上点个 Star 能让更多人发现它。",
-      "action": "在 GitHub 上加星标"
-    },
     "integrations": "集成",
     "chat": "聊天",
     "collapse": "折叠侧边栏",
@@ -3410,81 +3312,6 @@
     "openFailed": "此对话已不可用。",
     "localModelDownloading": "助手模型仍在下载中。准备就绪后即可聊天。",
     "localModelMissing": "在设置中为“聊天”选择一个模型，即可在此设备上聊天。"
-  },
-  "help": {
-    "open": "打开",
-    "helpCenter": {
-      "title": "帮助中心",
-      "description": "最常被问到的问题的指南和解答。"
-    },
-    "feedback": {
-      "title": "发送反馈",
-      "problem": {
-        "tab": "问题",
-        "title": "报告问题",
-        "description": "告诉我们发生了什么。每份报告都有人阅读,并通过电子邮件回复。",
-        "placeholder": "发生了什么、你期望的结果,以及你尝试过的方法",
-        "send": "发送报告",
-        "sentTitle": "谢谢,我们已收到你的报告。"
-      },
-      "idea": {
-        "tab": "想法",
-        "title": "提出想法",
-        "description": "怎样能让 OpenWhispr 更有用?告诉我们你会用它做什么。",
-        "placeholder": "你希望 OpenWhispr 做什么,以及它能如何帮到你",
-        "send": "发送想法",
-        "sentTitle": "谢谢,我们已收到你的想法。"
-      },
-      "addScreenshot": "添加截图",
-      "pasteHint": "或直接粘贴到文本框中",
-      "removeScreenshot": "移除 {{name}}",
-      "includeDiagnostics": "包含应用版本、操作系统和设置摘要",
-      "diagnosticsHint": "帮助我们复现问题。绝不包含你的笔记、转录、音频或 API 密钥。",
-      "showDetails": "显示详情",
-      "hideDetails": "隐藏详情",
-      "details": {
-        "appVersion": "应用版本",
-        "os": "系统",
-        "locale": "语言",
-        "transcription": "语音转文字",
-        "cleanup": "AI 清理",
-        "plan": "方案"
-      },
-      "replyTo": "我们会回复到 {{email}}",
-      "sentDescription": "会有专人回复到 {{email}},通常在一个工作日内。如需补充,直接回复那封邮件即可。",
-      "sendAnother": "再发一条",
-      "errors": {
-        "failed": "我们无法发送。请检查网络连接后重试。",
-        "rateLimited": "你今天发送了很多反馈。请稍后再试,或发邮件到 support@openwhispr.com。",
-        "screenshotUnreadable": "无法读取该图片。请尝试 PNG 或 JPEG。",
-        "screenshotTooLarge": "该截图太大,无法发送。请尝试较小的截图。"
-      },
-      "email": {
-        "title": "通过邮件发送反馈",
-        "description": "登录后可直接在这里发送,也可以写信到 support@openwhispr.com。应用版本和操作系统会自动填入草稿。",
-        "send": "给支持团队发邮件",
-        "copyAddress": "复制地址"
-      }
-    },
-    "community": {
-      "title": "社区",
-      "github": {
-        "title": "在 GitHub 上提交 issue",
-        "description": "适用于带日志或复现步骤的技术问题。你的版本和操作系统已自动填写。",
-        "action": "新建 issue"
-      },
-      "discord": {
-        "title": "Discord 社区",
-        "description": "提问,看看其他人是怎么使用 OpenWhispr 的。",
-        "action": "加入 Discord"
-      }
-    }
-  },
-  "postMigration": {
-    "title": "欢迎回到 OpenWhispr",
-    "description": "您的笔记和设置已从此前的版本中保留下来。不过 macOS 会将其视为一款全新的应用，因此需要您重新授予一些权限。",
-    "done": "完成",
-    "remindLater": "稍后提醒我"
   },
   "apiKeyInput": {
     "placeholder": "输入你的 API Key",
@@ -3997,8 +3824,7 @@
         "calendars": "日历",
         "api": "API 密钥",
         "mcp": "MCP 服务器"
-      },
-      "docs": "集成文档"
+      }
     },
     "connectors": {
       "description": "让助手使用您的工具。每封邮件、每条消息和每个议题发出前都需要您批准。"

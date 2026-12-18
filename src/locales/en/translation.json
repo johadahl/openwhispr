@@ -83,9 +83,6 @@
     "quit": "Quit OpenWhispr",
     "speech": "Speech",
     "settings": "Settings...",
-    "help": "Help",
-    "learnMore": "Learn More",
-    "sendFeedback": "Send Feedback...",
     "file": "File",
     "closeWindow": "Close Window",
     "edit": "Edit",
@@ -273,7 +270,6 @@
         "titleLineOne": "Try your",
         "titleLineTwo": "first dictation",
         "description": "Press {{hotkey}} and start speaking. OpenWhispr will turn your voice into text.",
-        "founder": "Hey, I’m Gabe, the founder. Thanks for trying OpenWhispr!",
         "prompt": "Click the box below, press your shortcut, and tell me: what would you love OpenWhispr to do for you?",
         "placeholder": "Click here, then press your shortcut. OpenWhispr types into any text box."
       },
@@ -662,19 +658,6 @@
     }
   },
   "controlPanel": {
-    "update": {
-      "readyTitle": "Update ready to install",
-      "readyDescription": "Click 'Install Update' to restart with the latest version.",
-      "installTitle": "Install Update",
-      "installDescription": "OpenWhispr will restart to apply the update. Any in-progress work will be saved.",
-      "couldNotInstallTitle": "Couldn't install update",
-      "couldNotInstallDescription": "Something went wrong. Please try again.",
-      "couldNotDownloadTitle": "Couldn't download update",
-      "couldNotDownloadDescription": "Check your internet connection and try again.",
-      "installing": "Installing...",
-      "installButton": "Install Update",
-      "availableButton": "Update Available"
-    },
     "limit": {
       "weeklyDescription": "Your limit resets on a rolling basis. Upgrade to Pro for unlimited use."
     },
@@ -1227,15 +1210,6 @@
       }
     }
   },
-  "auth": {
-    "legal": {
-      "and": "and",
-      "prefix": "By continuing, you agree to our",
-      "privacy": "Privacy Policy",
-      "suffix": "",
-      "terms": "Terms of Service"
-    }
-  },
   "calendar": {
     "title": "Google Calendar",
     "status": "Status",
@@ -1624,10 +1598,6 @@
       "system": {
         "description": "Updates, storage & developer tools",
         "label": "System"
-      },
-      "help": {
-        "label": "Get help",
-        "description": "Report a problem, suggest an idea, or find an answer."
       }
     },
     "title": "Settings"
@@ -1937,68 +1907,12 @@
         },
         "wlCopyDesc": "Clipboard tool that Wayland apps read pasted text from on this desktop"
       },
-      "updates": {
-        "automaticUpdates": "Automatic updates",
-        "automaticUpdatesDescription": "Download and install updates in the background",
-        "badges": {
-          "dev": "Dev",
-          "latest": "Latest",
-          "update": "Update"
-        },
-        "checkForUpdates": "Check for Updates",
-        "checking": "Checking...",
-        "checksOff": "This build doesn't check for updates",
+      "version": {
+        "title": "Version",
         "currentVersion": "Current version",
         "devMode": "Running in development mode",
-        "dialogs": {
-          "almostThere": {
-            "description": "The update is almost ready. Please wait a moment.",
-            "title": "Almost there"
-          },
-          "checkFailed": {
-            "description": "We had trouble checking for updates. Please try again later.",
-            "title": "Couldn't check for updates"
-          },
-          "downloadFailed": {
-            "description": "We had trouble downloading the update. Please try again.",
-            "title": "Couldn't download update"
-          },
-          "installFailed": {
-            "description": "We had trouble installing the update. Please try again.",
-            "title": "Couldn't install update"
-          },
-          "installUpdate": {
-            "confirmText": "Install & Restart",
-            "description": "OpenWhispr will restart to apply the update.",
-            "title": "Install Update"
-          },
-          "noUpdates": {
-            "description": "You're on the latest version.",
-            "title": "No Updates"
-          },
-          "updateAvailable": {
-            "description": "Update available: v{{version}}",
-            "title": "Update Available"
-          }
-        },
-        "downloadUpdate": "Download Update {{version}}",
-        "downloading": "Downloading... {{progress}}%",
-        "installAndRestart": "Install & Restart",
-        "latestVersion": "You're on the latest version",
-        "managedByPackageManager": "Updates are installed through your package manager",
-        "newVersion": "A newer version is available",
-        "newVersionAvailable": "New version available",
-        "restarting": "Restarting...",
-        "title": "Updates",
-        "versionPlaceholder": "—",
-        "whatsNew": "What's new in v{{version}}",
-        "managedByOrganization": "Managed by your organization.",
-        "itManaged": "Your organization manages updates.",
-        "policyLoading": "Loading update settings…",
-        "policyUnavailable": "Update settings couldn’t be loaded. Check for updates to try again.",
-        "policyChanged": "Update policy changed. Check for updates again.",
-        "managedBadge": "Managed",
-        "stagedBeforePolicy": "An update was staged before this policy applied and may install when the app quits. Contact IT before quitting or restarting."
+        "devBadge": "Dev",
+        "versionPlaceholder": "—"
       },
       "translationHotkey": {
         "title": "Translation Hotkey",
@@ -2032,12 +1946,8 @@
       "cloudBackupDescription": "Back up your transcriptions and notes to the cloud for seamless access across devices.",
       "cloudBackupTeamCaveat": "Notes in teamspaces and notes you've shared always sync, regardless of this setting. Chats that use Private content stay on this device. Chats from earlier versions and chats restored from Backup are also excluded.",
       "cloudNotesMigration": "Backing up notes… {{done}} / {{total}}",
-      "description": "Control what data leaves your device. Everything is off by default.",
-      "title": "Privacy",
       "usageAnalytics": "Usage analytics",
       "usageAnalyticsDescription": "Help us improve OpenWhispr by sharing anonymous performance metrics. We never send transcription content — only timing and error data.",
-      "modelListUpdates": "Model list updates",
-      "modelListUpdatesDescription": "Check OpenWhispr's public model list on GitHub every 15 minutes for new and retired models. Changes take full effect after restart.",
       "insightsSync": "Sync personal Insights",
       "insightsSyncDescription": "Sync word counts, the date and exact time of each dictation, durations, and model types across your devices. Transcript content is never included. When you're signed in, clearing history also removes these counters from this device and your account.",
       "insightsSyncRequiresAccount": "Sign in to sync content-free Insights data across your devices.",
@@ -2497,14 +2407,6 @@
     "upload": "Upload",
     "dictionary": "Dictionary",
     "settings": "Settings",
-    "getHelp": "Get help",
-    "githubStar": {
-      "title": "OpenWhispr is open source",
-      "body": "If it saves you time, a star on GitHub helps more people find it.",
-      "localTitle": "Your voice stays on this device",
-      "localBody": "OpenWhispr is open source. A star on GitHub helps more people find it.",
-      "action": "Star on GitHub"
-    },
     "integrations": "Integrations",
     "chat": "Chat",
     "collapse": "Collapse sidebar",
@@ -3478,81 +3380,6 @@
       }
     }
   },
-  "help": {
-    "open": "Open",
-    "helpCenter": {
-      "title": "Help Center",
-      "description": "Guides and answers to the questions we hear most."
-    },
-    "feedback": {
-      "title": "Send feedback",
-      "problem": {
-        "tab": "Problem",
-        "title": "Report a problem",
-        "description": "Tell us what happened. A person reads every report and replies by email.",
-        "placeholder": "What happened, what you expected, and what you tried",
-        "send": "Send report",
-        "sentTitle": "Thanks, your report is with us."
-      },
-      "idea": {
-        "tab": "Idea",
-        "title": "Suggest an idea",
-        "description": "What would make OpenWhispr more useful? Tell us what you'd use it for.",
-        "placeholder": "What you'd like OpenWhispr to do, and what it would help you with",
-        "send": "Send idea",
-        "sentTitle": "Thanks, your idea is with us."
-      },
-      "addScreenshot": "Add screenshot",
-      "pasteHint": "or paste one into the text box",
-      "removeScreenshot": "Remove {{name}}",
-      "includeDiagnostics": "Include app version, OS and setup summary",
-      "diagnosticsHint": "Helps us reproduce it. Never your notes, transcripts, audio or API keys.",
-      "showDetails": "Show details",
-      "hideDetails": "Hide details",
-      "details": {
-        "appVersion": "App version",
-        "os": "System",
-        "locale": "Language",
-        "transcription": "Speech to Text",
-        "cleanup": "AI cleanup",
-        "plan": "Plan"
-      },
-      "replyTo": "We'll reply to {{email}}",
-      "sentDescription": "A person will reply to {{email}}, usually within one business day. To add anything, just reply to that email.",
-      "sendAnother": "Send another",
-      "errors": {
-        "failed": "We couldn't send that. Check your connection and try again.",
-        "rateLimited": "You've sent a lot of feedback today. Try again later, or email support@openwhispr.com.",
-        "screenshotUnreadable": "That image couldn't be read. Try a PNG or JPEG.",
-        "screenshotTooLarge": "That screenshot is too large to send. Try a smaller one."
-      },
-      "email": {
-        "title": "Email us your feedback",
-        "description": "Sign in to send it from here, or write to support@openwhispr.com. Your app version and OS go into the draft for you.",
-        "send": "Email support",
-        "copyAddress": "Copy address"
-      }
-    },
-    "community": {
-      "title": "Community",
-      "github": {
-        "title": "Open an issue on GitHub",
-        "description": "For technical bugs with logs or steps. Your version and OS are filled in.",
-        "action": "New issue"
-      },
-      "discord": {
-        "title": "Discord community",
-        "description": "Ask questions and see how other people use OpenWhispr.",
-        "action": "Join Discord"
-      }
-    }
-  },
-  "postMigration": {
-    "title": "Welcome back to OpenWhispr",
-    "description": "Your notes and settings carried over from the previous version. macOS treats this as a new app though, so a few permissions need to be granted again.",
-    "done": "Done",
-    "remindLater": "Remind Me Later"
-  },
   "apiKeyInput": {
     "placeholder": "Paste your API key",
     "label": "API Key",
@@ -4064,8 +3891,7 @@
         "calendars": "Calendars",
         "api": "API keys",
         "mcp": "MCP server"
-      },
-      "docs": "Integration docs"
+      }
     },
     "connectors": {
       "description": "Let the assistant use your tools. You approve every email, message and issue before it goes out."

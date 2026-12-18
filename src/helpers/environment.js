@@ -53,9 +53,8 @@ const PERSISTED_KEYS = [
   "VERTEX_PROJECT",
   "VERTEX_LOCATION",
   // Written by the Settings debug toggle (set-debug-logging)
-  "OPENWHISPR_LOG_LEVEL",
+  "LOCALWHISPR_LOG_LEVEL",
   // "bundled" turns off model catalog updates (Settings privacy toggle, or managed installs)
-  "OPENWHISPR_MODEL_REGISTRY_MODE",
 ];
 
 // .env holds one KEY=value line per setting. dotenv starts a new line at CR,
@@ -589,9 +588,9 @@ class EnvironmentManager {
 
         const lines = content.split("\n");
         const logLevelIndex = lines.findIndex((line) =>
-          line.trim().startsWith("OPENWHISPR_LOG_LEVEL=")
+          line.trim().startsWith("LOCALWHISPR_LOG_LEVEL=")
         );
-        const logLevelLine = `OPENWHISPR_LOG_LEVEL=${logLevel}`;
+        const logLevelLine = `LOCALWHISPR_LOG_LEVEL=${logLevel}`;
         if (logLevelIndex !== -1) {
           lines[logLevelIndex] = logLevelLine;
         } else {
@@ -602,19 +601,9 @@ class EnvironmentManager {
         const tmpPath = `${envPath}.tmp`;
         await fsPromises.writeFile(tmpPath, lines.join("\n"), "utf8");
         await fsPromises.rename(tmpPath, envPath);
-        process.env.OPENWHISPR_LOG_LEVEL = logLevel;
+        process.env.LOCALWHISPR_LOG_LEVEL = logLevel;
       });
     return envWriteQueue;
-  }
-
-  // Off keeps the app on its bundled model catalog: no cached update, no network check.
-  saveModelRegistryUpdates(enabled) {
-    if (enabled) {
-      delete process.env.OPENWHISPR_MODEL_REGISTRY_MODE;
-      return this.removeKeyFromEnvFile("OPENWHISPR_MODEL_REGISTRY_MODE");
-    }
-    process.env.OPENWHISPR_MODEL_REGISTRY_MODE = "bundled";
-    return this._writeEnvFileAtomic(path.join(app.getPath("userData"), ".env"));
   }
 
   async clearAllPersistedData() {
